@@ -1,6 +1,7 @@
 # Estructura Html básica
 
-`<!doctype html>
+``html
+<!doctype html>
 <html>
 <head>
    <meta charset="UTF-8">
@@ -9,4 +10,5 @@
 <body>
 
 </body>
-</html>`
+</html>
+``
