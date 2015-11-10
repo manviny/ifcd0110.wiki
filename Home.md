@@ -1,2 +1,1 @@
-1. [Etiquetas HTML](https://github.com/manviny/ifcd0110/wiki/1.--etiquetas-HTML)
-1. [Estilos CSS](https://github.com/manviny/ifcd0110/wiki/2.--estilos-CSS)
+[HTML básico](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico)
