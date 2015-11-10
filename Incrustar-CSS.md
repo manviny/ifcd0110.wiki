@@ -1,13 +1,10 @@
 1ª forma
 ```css
-<!doctype html>
-<html>
-
-<head>
-<title>Page Title</title>
-</head>
-<body style="color:#FF0000">
-Hola Mundo
-</body>
-</html>
+html, body{
+    font-family: Arial, sans-serif;
+    color: #666666;
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+}
 ```
