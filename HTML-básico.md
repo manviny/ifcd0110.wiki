@@ -1,7 +1,8 @@
-##[títulos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#t%C3%ADtulos)
-##[párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#p%C3%A1rrafos)  
+#Inicio
+* [títulos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#t%C3%ADtulos)
+* [párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#p%C3%A1rrafos)  
 
-# Títulos
+#Títulos
 
 ```html
 <!DOCTYPE html>
@@ -14,6 +15,8 @@
 </body>
 </html>
 ```
+[volver](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#inicio)  
+
 
 #Párrafos
 ```html
@@ -33,3 +36,4 @@ How exciting
 </body>
 </html>
 ```
+[volver](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico/_edit#inicio) 
